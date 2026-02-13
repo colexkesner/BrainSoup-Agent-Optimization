@@ -1,0 +1,83 @@
+{
+  "overall": {
+    "mean_ALICE_rate": 0.3206181649265527,
+    "mean_Poverty_rate": 0.1925971366835611,
+    "mean_Rate_gap": 0.12802102824299158,
+    "correlation_ALICE_vs_Poverty": 0.014975185204670024
+  },
+  "year_2023": {
+    "mean_ALICE_rate": 0.3271035456014649,
+    "mean_Poverty_rate": 0.176760316763424,
+    "mean_Rate_gap": 0.1503432288380409,
+    "top_counties_by_ALICE_rate": [
+      "Wheeler",
+      "Clayton",
+      "Randolph",
+      "Rockdale",
+      "Chattooga"
+    ],
+    "top_counties_by_Rate_gap": [
+      "Dade",
+      "Rockdale",
+      "Clayton",
+      "Newton",
+      "Henry"
+    ]
+  },
+  "Bulloch": [
+    {
+      "Year": 2010,
+      "ALICE_rate": 0.26325599841364267,
+      "Poverty_rate": 0.29260360896291887,
+      "Rate_gap": -0.029347610549276204
+    },
+    {
+      "Year": 2012,
+      "ALICE_rate": 0.2323527210120518,
+      "Poverty_rate": 0.277865109663897,
+      "Rate_gap": -0.045512388651845204
+    },
+    {
+      "Year": 2014,
+      "ALICE_rate": 0.290899241603467,
+      "Poverty_rate": 0.3008822163751741,
+      "Rate_gap": -0.00998297477170712
+    },
+    {
+      "Year": 2016,
+      "ALICE_rate": 0.20854946802468668,
+      "Poverty_rate": 0.23936995948657755,
+      "Rate_gap": -0.030820491461890864
+    },
+    {
+      "Year": 2018,
+      "ALICE_rate": 0.3026903347234011,
+      "Poverty_rate": 0.22131601284275013,
+      "Rate_gap": 0.081374321880651
+    },
+    {
+      "Year": 2019,
+      "ALICE_rate": 0.27236529680365296,
+      "Poverty_rate": 0.24515068493150685,
+      "Rate_gap": 0.027214611872146105
+    },
+    {
+      "Year": 2021,
+      "ALICE_rate": 0.26351281253242037,
+      "Poverty_rate": 0.21821074108655808,
+      "Rate_gap": 0.04530207144586229
+    },
+    {
+      "Year": 2022,
+      "ALICE_rate": 0.3004653502704062,
+      "Poverty_rate": 0.2588982517922274,
+      "Rate_gap": 0.0415670984781788
+    },
+    {
+      "Year": 2023,
+      "ALICE_rate": 0.288918290951336,
+      "Poverty_rate": 0.21866528978959598,
+      "Rate_gap": 0.07025300116173999
+    }
+  ]
+}
